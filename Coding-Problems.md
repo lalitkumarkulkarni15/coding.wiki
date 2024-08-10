@@ -12,3 +12,4 @@
 1. Find maximum element in an integer array.
 2. Find the common elements in 2 array of integers. ( Intersection )
 3. Find the elements in 2 arrays which are not common between them.
+4. Find the missing integer in the integer array.
