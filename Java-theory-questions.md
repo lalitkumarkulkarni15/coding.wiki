@@ -4,3 +4,4 @@
 4. What are the enhancements done in switch case in the latest versions of Java?
 5. When to use Abstract classes and interfaces after Java 8?
 6. Difference between Synchronous Map, Concurrent Hashmap and Hashtable? Performance?
+7. How to make an Arraylist threadsafe? Explain copyOnWriteArrayList?
