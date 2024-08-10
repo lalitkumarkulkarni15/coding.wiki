@@ -11,3 +11,5 @@
 11. Explain what are the changes done in the java collections after java 8 version?
 12. Explain what are the changes done in the jvm memory after java 8 ( including java 8 )?
 13. Explain the responsibilities of Stack, native method Stack, method area, heap, String constant pool, metaspace, permgen?
+14. Explain the class loader hierarchy Bootstrap, extension and system / application class loader and its responsibilities?
+15. Explain the garbage collection cycles and functioning?
