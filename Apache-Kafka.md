@@ -1,0 +1,3 @@
+1. How to set up Apache Kafka Cluster? What are the different options? On-Premise? Cloud? 
+2. Explain how to create a DLQ implementation using Spring Kafka?
+3. Explain the acknowledgement modes in Kafka producer?
