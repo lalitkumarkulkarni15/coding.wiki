@@ -3,3 +3,5 @@
 3. Explain the acknowledgement modes in Kafka producer?
 4. Explain the delivery semantics in Kafka?
 5. How to have an immutable Consumer in Apache Kafka?
+6. What are the data types naturally supported by Apache Kafka?
+7. How to use xml for data transportation in Apache Kafka?
