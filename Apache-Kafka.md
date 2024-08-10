@@ -2,3 +2,4 @@
 2. Explain how to create a DLQ implementation using Spring Kafka?
 3. Explain the acknowledgement modes in Kafka producer?
 4. Explain the delivery semantics in Kafka?
+5. How to have an immutable Consumer in Apache Kafka?
