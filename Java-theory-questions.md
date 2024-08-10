@@ -1,4 +1,4 @@
-1. What is a Record? In which version was it introduced? What is the benefit of a Record?
+1. What is immutability? Why is it important? Where can we use immutable objects in real life projects? What is a Record? In which version was it introduced? What is the benefit of a Record?
 2. What is Completable Future? what are its benefits?
 3. What are sealed classes? What are its benefits? Where can we use Sealed classes?
 4. What are the enhancements done in switch case in the latest versions of Java?
