@@ -13,3 +13,4 @@
 13. Explain the responsibilities of Stack, native method Stack, method area, heap, String constant pool, metaspace, permgen?
 14. Explain the class loader hierarchy Bootstrap, extension and system / application class loader and its responsibilities?
 15. Explain the garbage collection cycles and functioning?
+16. Explain how the diamond problem arises in Java? How to resolve it?
