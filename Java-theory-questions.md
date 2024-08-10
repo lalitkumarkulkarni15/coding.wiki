@@ -7,3 +7,6 @@
 7. How to make an Arraylist threadsafe? Explain copyOnWriteArrayList?
 8. Difference between StringBuffer and StringBuilder? When to use which one?
 9. Explain some of the methods of object class? 
+10. Explain various rules of method overriding and method overloading? 
+11. Explain what are the changes done in the java collections after java 8 version?
+12. Explain what are the changes done in the jvm memory after java 8 ( including java 8 )?
