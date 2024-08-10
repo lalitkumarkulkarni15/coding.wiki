@@ -10,3 +10,4 @@
 10. Explain various rules of method overriding and method overloading? 
 11. Explain what are the changes done in the java collections after java 8 version?
 12. Explain what are the changes done in the jvm memory after java 8 ( including java 8 )?
+13. Explain the responsibilities of Stack, native method Stack, method area, heap, String constant pool, metaspace, permgen?
