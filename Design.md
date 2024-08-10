@@ -1,1 +1,1 @@
-1. Design Observability of Spring Boot applications? Alerts? Historical logging? Tools?
+1. Design Observability of Spring Boot applications? Micrometer? Alerts? Historical logging? Tools?
