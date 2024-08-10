@@ -3,3 +3,4 @@
 3. What are sealed classes? What are its benefits? Where can we use Sealed classes?
 4. What are the enhancements done in switch case in the latest versions of Java?
 5. When to use Abstract classes and interfaces after Java 8?
+6. Difference between Synchronous Map, Concurrent Hashmap and Hashtable? Performance?
