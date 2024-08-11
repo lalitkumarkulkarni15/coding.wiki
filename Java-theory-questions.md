@@ -16,3 +16,8 @@
 16. Explain how the diamond problem arises in Java? How to resolve it?
 17. Explain the significance of serial version uuid during Serialization?
 18. Explain wild card mapping in Java Generics?
+19. What do you mean by Encapsulation, Abstraction, Polymorphism and Inheritance? With Examples?
+20. Difference between Spliterator and iterator and list iterator?
+21. Explain the concept of fail safe and fail fast? Examples?
+23. Difference between immutable list and unmodifiable list?
+
