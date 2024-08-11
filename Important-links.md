@@ -3,3 +3,4 @@
 3. [Design Gurus](https://www.designgurus.io/)
 4. [Arsalan Ahmed](https://www.linkedin.com/in/arslanahmad/)
 5. [Alex Xu](https://www.linkedin.com/in/alexxubyte/)
+6. [Ashish Pratap Singh](https://github.com/ashishps1)
