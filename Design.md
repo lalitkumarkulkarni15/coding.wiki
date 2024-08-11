@@ -8,3 +8,6 @@
 8. How to horizontally scale the Apache Kafka?
 9. What are the performance bottlenecks of Apache Kafka with Spring Boot?
 10. How to implement caching with Spring Boot? Redis cache?
+11. How will you decide between sql and no sql databases?
+12. What is the role of load balancers in Microservice?
+13. Explain the architecture and its components for Spring Boot + No Sql database + Redis cache + Apache Kafka + Microsoft Azure.
