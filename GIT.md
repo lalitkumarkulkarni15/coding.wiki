@@ -1,4 +1,4 @@
-* Important GIT Commands ( [GIT Commands](https://www.linkedin.com/posts/ashishps1_git-commands-i-used-99-of-the-time-being-activity-7206518146327846912-kvlY?utm_source=share&utm_medium=member_desktop) )
+* Important GIT Commands ( reference : [GIT Commands](https://www.linkedin.com/posts/ashishps1_git-commands-i-used-99-of-the-time-being-activity-7206518146327846912-kvlY?utm_source=share&utm_medium=member_desktop) )
 
 1. 𝐠𝐢𝐭 𝐝𝐢𝐟𝐟: Show file differences not yet staged.
 2. 𝐠𝐢𝐭 𝐜𝐨𝐦𝐦𝐢𝐭 -𝐚 -𝐦 "𝐜𝐨𝐦𝐦𝐢𝐭 𝐦𝐞𝐬𝐬𝐚𝐠𝐞": Commit all tracked changes with a message.
