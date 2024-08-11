@@ -14,3 +14,7 @@
 14. How to deploy a spring boot microservices to Kubernetes.
 15. How to secure the microservices using OAuth 2.0 / JWT using Spring Security.
 16. How to design cloud architecture using Microsoft Azure to deploy spring boot microservice. ( Consume various relevant managed services ). 
+
+Important Links :   
+
+1. [Design a URL shortener](https://www.linkedin.com/posts/ashishps1_i-published-first-system-design-interview-activity-7228399767821676546-zreo?utm_source=share&utm_medium=member_desktop)
