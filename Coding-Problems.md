@@ -22,3 +22,10 @@
 5. Sort a hashmap of String, Integer on the basis of descending order of key or value i.e. Stirng / Integer respectively.
 6. Remove duplicate employee values from hashmap.
 7. From a hashmap of id and employees find out the average, max, min, sum of salary of employees. 
+
+# Design Patterns and other conceptual topics
+
+1. Create your own immutable class.
+2. Create a Singleton class.
+3. Write code to achieve Serialisation.
+4. Write code to demonstrate completable future.
