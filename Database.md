@@ -1,3 +1,7 @@
 1. In RDBMS explain what are various types of views?
 2. Explain what are indexes? Advantages and disadvantages?
 3. Explain table partitioning? Advantages and disadvantages?
+
+Important Links :- 
+
+1. [SQL learning roadmap](https://www.linkedin.com/posts/milanmilanovic_sql-roadmap-if-youre-starting-to-learn-activity-7228437535369101312-gxHt?utm_source=share&utm_medium=member_desktop).
