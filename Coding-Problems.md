@@ -29,3 +29,6 @@
 2. Create a Singleton class.
 3. Write code to achieve Serialisation.
 4. Write code to demonstrate completable future.
+5. Write code to create StackOverFlow exception.
+6. Write code to generate ConcurrentModificationError.
+
