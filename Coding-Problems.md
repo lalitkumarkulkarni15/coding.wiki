@@ -19,6 +19,17 @@
 16. Check if a string is palindrome or not.
 17. Given a list of lists of strings, flatten it into a single list of unique words.
 18. Print fibonacci series.
+19. Given a sentence, find and print the frequency of each word.
+20. Given a list of names, group them by their first letter, and then count the number of names in each group.
+21. Given a List of strings, write a program to count the number of strings that start with a specific character using streams.
+22. Write a program to convert a List of strings to uppercase using streams.
+23. Find the average length of strings in a list using streams.
+24. Find the longest string in a list using streams.
+25. Sort the strings based on their length in ascending order
+        List<String> fruits = Arrays.asList("apple", "cherry", "banana", "pineapple", "kiwi", "elderberry");
+26. Sort the list of strings based on the index of the first occurrence of "e" in each string and print the result.
+27. Sort a list of strings ignoring case sensitivity using a case-insensitive comparator.
+28. Finding the Frequency of an Element in an ArrayList.
 
 
 # Integer
@@ -41,6 +52,19 @@
 15. Find the frequency of each element in an array.
 16. Find the sum of all digits of a number.
 17. Merge two unsorted arrays into a single sorted array.
+18. Find and print duplicate numbers in an array if it contains multiple duplicates?
+19. Given a list of words, filter and print the palindromes.
+20. Write a program to find the sum of all elements in a List using streams.
+21. Given a List of integers, write a program to find the maximum element using streams.
+22. Given a List of integers, write a program to filter out the even numbers using streams.
+23. Write a program to find the average of a List of floating-point numbers using streams.
+24. Find the second smallest element in a list of integers using streams.
+25. Find the intersection of two lists using streams
+        List<Integer> list1 = Arrays.asList(1, 2, 3, 4, 5);
+        List<Integer> list2 = Arrays.asList(4, 5, 6, 7, 8);
+26. Sort the list of integers in descending order and print the result
+27. Finding the Maximum Element in an ArrayList
+28. Shuffling Elements of an ArrayList.
 
 # Streams API
 
@@ -61,6 +85,20 @@
         );
 
 9. Flatten a list of lists : List<List<Integer>> listOfLists = Arrays.asList(Arrays.asList(1, 2), Arrays.asList(3, 4), Arrays.asList(5, 6));
+10. Write a program to check if all elements in a List satisfy a given condition using streams.
+11. Check if a list contains a specific element using streams.
+12. Create a new list containing the square of each element from the original list using streams
+13. Group a list of objects based on a specific attribute using streams.
+14. Remove null values from a list using streams.
+15. Sort the list of employees based on their age in ascending order and print the result.
+16. Sort the list of employees based on their age in ascending order. If the ages are the same, compare by salary. Print the result.
+17. Sort a list of dates in ascending order using the comparing() method with a lambda expression.
+18. Reversing an Array
+19. Removing All Occurrences of an Element from an ArrayList
+20. Copying Elements from ArrayList to Array
+21. Finding the Index of the Last Occurrence of an Element in a List
+22. Creating an Unmodifiable List
+23. Creating a Synchronized List
 
 
 # Design Patterns and other conceptual topics
