@@ -17,6 +17,8 @@
 
 *  Important Links :   
 
+1. [Object oriented design principles](https://github.com/ashishps1/awesome-low-level-design)
+
 1. [Design a URL shortener](https://www.linkedin.com/posts/ashishps1_i-published-first-system-design-interview-activity-7228399767821676546-zreo?utm_source=share&utm_medium=member_desktop)
 
 2. [CAP Theorem](https://www.linkedin.com/posts/ashishps1_if-you-want-to-learn-about-%3F%3F%3F-%3F%3F%3F%3F%3F%3F%3F-activity-7224407906354393090-nbP0?utm_source=share&utm_medium=member_desktop)
