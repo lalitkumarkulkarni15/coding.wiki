@@ -15,5 +15,5 @@
 
 # Streams API
 
-1. Split an arraylist of employees on the basis of male and female?
+1. Split an arraylist of employees on the basis of Gender (male and female)?
 2. Sort an arraylist of employees on the basis of descending order of employee salary and ascending order of employee date of birth?
