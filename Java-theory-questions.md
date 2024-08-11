@@ -20,4 +20,5 @@
 20. Difference between Spliterator and iterator and list iterator?
 21. Explain the concept of fail safe and fail fast? Examples?
 23. Difference between immutable list and unmodifiable list?
+24. Explain and list down the features which are added in Java after Java 8 until Java 22?
 
