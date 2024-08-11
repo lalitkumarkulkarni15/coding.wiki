@@ -15,3 +15,4 @@
 15. Explain the garbage collection cycles and functioning?
 16. Explain how the diamond problem arises in Java? How to resolve it?
 17. Explain the significance of serial version uuid during Serialization?
+18. Explain wild card mapping in Java Generics?
