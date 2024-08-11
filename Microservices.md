@@ -1,0 +1,8 @@
+1. What are advantages and disadvantages of microservices?
+2. Why do we need an API Gateway in microservices?
+3. Why do we need a Service Registry in microservices?
+4. Why microservices should be stateless? What would be the impact if microservices are not stateless?
+5. Why do we need hysterix circuit breaker?
+6. How to achieve distributed logging and tracing in microservices?
+7. What are 2 and 3 phase commits?
+8. How distributed transactions are handled in microservices?
