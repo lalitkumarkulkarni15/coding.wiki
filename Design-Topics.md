@@ -11,3 +11,4 @@
 11. How will you decide between sql and no sql databases?
 12. What is the role of load balancers in Microservice?
 13. Explain the architecture and its components for Spring Boot + No Sql database + Redis cache + Apache Kafka + Microsoft Azure.
+14. How to deploy a spring boot microservices to Kubernetes.
