@@ -17,7 +17,8 @@
 
 *  Important Links :   
 
-[System Design topics](https://github.com/ashishps1/awesome-system-design-resources)
+* [System Design topics](https://github.com/ashishps1/awesome-system-design-resources)
+* [System Design Fundamentals](https://www.linkedin.com/posts/ashishps1_how-id-learn-system-design-fundamentals-activity-7221370924116103169--b_L?utm_source=share&utm_medium=member_desktop)
 
 1. [Object oriented design principles](https://github.com/ashishps1/awesome-low-level-design)
 
