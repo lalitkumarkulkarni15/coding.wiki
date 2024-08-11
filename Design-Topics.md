@@ -12,3 +12,4 @@
 12. What is the role of load balancers in Microservice?
 13. Explain the architecture and its components for Spring Boot + No Sql database + Redis cache + Apache Kafka + Microsoft Azure.
 14. How to deploy a spring boot microservices to Kubernetes.
+15. How to secure the microservices using OAuth 2.0 / JWT using Spring Security.
