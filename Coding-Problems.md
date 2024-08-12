@@ -68,7 +68,7 @@
 
 # Streams API
 
-1. Split an arraylist of employees on the basis of Gender (male and female)?
+1. Split an arraylist of employees on the basis of Gender (male and female)? Done.
 2. Sort an arraylist of employees on the basis of descending order of employee salary and ascending order of employee date of birth?
 3. Remove the duplicate employee objects from an arraylist. Consider employees are duplicate if their id is same.
 4. Find out the duplicate employees in an arraylist? Create a new arraylist with employees who are duplicate?
