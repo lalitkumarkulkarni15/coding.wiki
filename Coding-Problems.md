@@ -1,16 +1,16 @@
 # String
 
-1. Reverse the words of a given string?
-2. Write a program to print the count of each character in a String?
-3. String s = "1234". Output should be the total.
-4. How to find only duplicate elements with its count from the String ArrayList in Java8?
-5. How to count each element/word from the String ArrayList in Java8?
-6. Given a sentence, find and print the frequency of each word.
-7. Given a list of names, group them by their first letter, and then count the number of names in each group.
-8. Given a list of words, filter and print the palindromes. List<String> strings = List.of("level", "hello", "radar", "world", "deed");
-9. Given two lists of strings, concatenate them and remove duplicates.
-9. Given a list of strings, sort them according to increasing order of their length.
-10. Count the total number of vowels in a collection of strings.
+1. Reverse the words of a given string? Done.
+2. Write a program to print the count of each character in a String? Done.
+3. String s = "1234". Output should be the total. Done.
+4. How to find only duplicate elements with its count from the String ArrayList in Java8? Done.
+5. How to count each element/word from the String ArrayList in Java8? Done.
+6. Given a sentence, find and print the frequency of each word. Done.
+7. Given a list of names, group them by their first letter, and then count the number of names in each group. Done.
+8. Given a list of words, filter and print the palindromes. List<String> strings = List.of("level", "hello", "radar", "world", "deed"); Done.
+9. Given two lists of strings, concatenate them and remove duplicates. Done.
+9. Given a list of strings, sort them according to increasing order of their length. Done.
+10. Count the total number of vowels in a collection of strings. Done.
 11. Count the occurrences of each character in a given string and return a map with character frequencies.
 12. Given a list of strings, sort them according to increasing order of their length.
 13. Given two lists of strings, merge them and remove duplicates.
