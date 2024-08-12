@@ -12,7 +12,7 @@
 12. Explain what are the changes done in the jvm memory after java 8 ( including java 8 )?
 13. Explain the responsibilities of Stack, native method Stack, method area, heap, String constant pool, metaspace, permgen?
 14. Explain the class loader hierarchy Bootstrap, extension and system / application class loader and its responsibilities?
-15. Explain the garbage collection cycles and functioning?
+15. Explain the garbage collection cycles and functioning? Refer this [blog](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7228789241680404483-jFJh?utm_source=share&utm_medium=member_desktop)
 16. Explain how the diamond problem arises in Java? How to resolve it?
 17. Explain the significance of serial version uuid during Serialization?
 18. Explain wild card mapping in Java Generics?
