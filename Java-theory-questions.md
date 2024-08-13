@@ -22,4 +22,6 @@
 23. Difference between immutable list and unmodifiable list?
 24. Explain and list down the features which are added in Java after Java 8 until Java 22?
 25. Explain static block, static method and static variables? What is the execution sequence with psvm?
+26. Explain the internal working of Collectors.groupingBy() and counting() with an example.
+27. Explain the internal working of Collectors.PartitionBy() with an example.
 
