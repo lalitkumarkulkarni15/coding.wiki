@@ -6,3 +6,4 @@
 6. What are the data types naturally supported by Apache Kafka?
 7. How to use xml for data transportation in Apache Kafka?
 8. Can we use Apache Kafka for synchronous communication? How?
+9. Explain the concept of Consumer Group?
