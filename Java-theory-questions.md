@@ -29,3 +29,20 @@
 30. Explain IntStream.range() working?
 31. List down the inbuilt functional interfaces in Java 8? Explain the working of Function, Predicate, Producer, Supplier?
 32. List down various types of collectors available in built? Explain how we can create our own collector?
+    - Collectors.teeing()
+    - Collectors.partitioningBy()
+    - Collectors.groupingBy()
+    - Collectors.maxBy()/minBy()
+    - Collectors.summingDouble/Long/Int() 
+    - Collectors.averagingDouble/Long/Int()
+    - Collectors.summarizingDouble/Long/Int()
+    - Collectors.counting()
+    - Collectors.joining()
+    - Collectors.collectingAndThen()
+    - Collectors.toUnmodifiableMap()
+    - Collectors.toMap()
+    - Collectors.toCollection()
+    - Collectors.toUnmodifiableSet()
+    - Collectors.toSet()
+    - Collectors.toUnmodifiableList()
+    - Collectors.toList()
