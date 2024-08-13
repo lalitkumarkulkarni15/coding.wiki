@@ -74,7 +74,7 @@
 4. Find out the duplicate employees in an arraylist? Create a new arraylist with employees who are duplicate? Done.
 5. Sort a hashmap of String, Integer on the basis of descending order of key or value i.e. Stirng / Integer respectively. Done.
 6. Remove duplicate employee values from hashmap. Done.
-7. From a hashmap of id and employees find out the average, max, min, sum of salary of employees. 
+7. From a hashmap of id and employees find out the average, max, min, sum of salary of employees. Done.
 8. Student Grade Classification - 70 and above pass . Done.
 
         List<Student> students = List.of(
@@ -84,12 +84,12 @@
                 new Student("David", 90)
         );
 
-9. Flatten a list of lists : List<List<Integer>> listOfLists = Arrays.asList(Arrays.asList(1, 2), Arrays.asList(3, 4), Arrays.asList(5, 6));
-10. Write a program to check if all elements in a List satisfy a given condition using streams.
-11. Check if a list contains a specific element using streams.
-12. Create a new list containing the square of each element from the original list using streams
-13. Group a list of objects based on a specific attribute using streams.
-14. Remove null values from a list using streams.
+9. Flatten a list of lists : List<List<Integer>> listOfLists = Arrays.asList(Arrays.asList(1, 2), Arrays.asList(3, 4), Arrays.asList(5, 6)); Done.
+10. Write a program to check if all elements in a List satisfy a given condition using streams. Done.
+11. Check if a list contains a specific element using streams. Done.
+12. Create a new list containing the square of each element from the original list using streams. Done.
+13. Group a list of objects based on a specific attribute using streams. Done.
+14. Remove null values from a list using streams. Done.
 15. Sort the list of employees based on their age in ascending order and print the result.
 16. Sort the list of employees based on their age in ascending order. If the ages are the same, compare by salary. Print the result.
 17. Sort a list of dates in ascending order using the comparing() method with a lambda expression.
