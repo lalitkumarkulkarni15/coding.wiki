@@ -6,3 +6,5 @@
 6. How to achieve distributed logging and tracing in microservices?
 7. What are 2 and 3 phase commits?
 8. How distributed transactions are handled in microservices?
+9. Explain CQRS design pattern in detail.
+10. Explain SAGA pattern in detail.
