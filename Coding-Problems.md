@@ -71,7 +71,7 @@
 1. Split an arraylist of employees on the basis of Gender (male and female)? Done.
 2. Sort an arraylist of employees on the basis of descending order of employee salary and ascending order of employee date of birth? Done
 3. Remove the duplicate employee objects from an arraylist. Consider employees are duplicate if their id is same. Done
-4. Find out the duplicate employees in an arraylist? Create a new arraylist with employees who are duplicate?
+4. Find out the duplicate employees in an arraylist? Create a new arraylist with employees who are duplicate? Done.
 5. Sort a hashmap of String, Integer on the basis of descending order of key or value i.e. Stirng / Integer respectively.
 6. Remove duplicate employee values from hashmap.
 7. From a hashmap of id and employees find out the average, max, min, sum of salary of employees. 
