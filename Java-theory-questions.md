@@ -61,3 +61,5 @@
     15. Collectors.toSet()
     16. Collectors.toUnmodifiableList()
     17. Collectors.toList()
+
+34. What are parallel streams? What is the default nature of streams? Parallel or Sequential?
