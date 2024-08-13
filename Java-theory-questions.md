@@ -27,4 +27,5 @@
 28. Explain the internal working of HashMap, Concurrent HashMap and Synchronised HashMap?
 29. Explain the internal working of stream.sorted(Comparator.comparing()) with an example?
 30. Explain IntStream.range() working?
+31. List down the inbuilt functional interfaces in Java 8? Explain the working of Function, Predicate, Producer, Supplier?
 
