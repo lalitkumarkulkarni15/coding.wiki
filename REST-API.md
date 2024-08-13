@@ -11,6 +11,7 @@
 11. What is singleton and collection resource in REST?
 12. What is collection and sub-collection resource?
 13. Explain the naming convention for creating a resource in REST. Refer this [URL](https://restfulapi.net/resource-naming/)
+14. What are the REST architectural constraints? Refer this [URL](https://restfulapi.net/rest-architectural-constraints/)
 
 Important links : 
 
