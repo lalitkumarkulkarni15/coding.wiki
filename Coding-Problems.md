@@ -99,6 +99,18 @@
 21. Finding the Index of the Last Occurrence of an Element in a List
 22. Creating an Unmodifiable List
 23. Creating a Synchronized List
+24. From a list of students who have marks as a property. Sort the students based on the marks with highest marks first. Then assign a rank to them and find out the student with 2nd rank.
+25. Find the highest rank in each department.
+26. Find the average marks in all departments.
+27. Find the Students who stays in Delhi and sort them by their names.
+28. Find the department who is having maximum number of students.
+29. Find the average age of male and female students.
+20. Find the list of students whose rank is in between 50 and 100.
+21. Find the list of students whose age is less than 30.
+22. Find the count of student in each department.
+23. Find all unique departments names.
+24. Find the max age of student.
+25. Group The Student By Department Names.
 
 
 # Design Patterns and other conceptual topics
