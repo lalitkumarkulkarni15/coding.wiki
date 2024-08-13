@@ -28,22 +28,36 @@
 29. Explain the internal working of stream.sorted(Comparator.comparing()) with an example?
 30. Explain IntStream.range() working?
 31. List down the inbuilt functional interfaces in Java 8? Explain the working of Function, Predicate, Producer, Supplier?
-32. List down various types of collectors available in built ( terminal operations )? Explain how we can create our own collector?
 
-    - Collectors.teeing()
-    - Collectors.partitioningBy()
-    - Collectors.groupingBy()
-    - Collectors.maxBy()/minBy()
-    - Collectors.summingDouble/Long/Int() 
-    - Collectors.averagingDouble/Long/Int()
-    - Collectors.summarizingDouble/Long/Int()
-    - Collectors.counting()
-    - Collectors.joining()
-    - Collectors.collectingAndThen()
-    - Collectors.toUnmodifiableMap()
-    - Collectors.toMap()
-    - Collectors.toCollection()
-    - Collectors.toUnmodifiableSet()
-    - Collectors.toSet()
-    - Collectors.toUnmodifiableList()
-    - Collectors.toList()
+32. What are various intermediate operations of streams in java?
+    1. filter(Predicate<? super T> predicate)
+    2. map(Function<? super T, ? extends R> mapper)
+    3. flatMap(Function<? super T, ? extends Stream<? extends R>> mapper)
+    4. distinct()
+    5. sorted()
+    6. sorted(Comparator<? super T> comparator)
+    7. peek(Consumer<? super T> action)
+    8. limit(long maxSize)
+    9. skip(long n)
+    10. mapToInt(ToIntFunction<? super T> mapper), mapToLong(ToLongFunction<? super T> mapper), mapToDouble(ToDoubleFunction<? super T> mapper)
+    
+
+33. List down various types of collectors available in built ( terminal operations )? Explain how we can create our own collector?
+
+    1. Collectors.teeing()
+    2. Collectors.partitioningBy()
+    3. Collectors.groupingBy()
+    4. Collectors.maxBy()/minBy()
+    5. Collectors.summingDouble/Long/Int() 
+    6. Collectors.averagingDouble/Long/Int()
+    7. Collectors.summarizingDouble/Long/Int()
+    8. Collectors.counting()
+    9. Collectors.joining()
+    10. Collectors.collectingAndThen()
+    11. Collectors.toUnmodifiableMap()
+    12. Collectors.toMap()
+    13. Collectors.toCollection()
+    14. Collectors.toUnmodifiableSet()
+    15. Collectors.toSet()
+    16. Collectors.toUnmodifiableList()
+    17. Collectors.toList()
