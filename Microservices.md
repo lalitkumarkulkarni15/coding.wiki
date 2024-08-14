@@ -8,3 +8,4 @@
 8. How distributed transactions are handled in microservices?
 9. Explain CQRS design pattern in detail.
 10. Explain SAGA pattern in detail.
+11. What is rate limiting? How to implement rate limiting in Spring Boot?
