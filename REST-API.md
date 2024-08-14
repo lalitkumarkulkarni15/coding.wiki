@@ -12,6 +12,10 @@
 12. What is collection and sub-collection resource?
 13. Explain the naming convention for creating a resource in REST. Refer this [URL](https://restfulapi.net/resource-naming/)
 14. What are the REST architectural constraints? Refer this [URL](https://restfulapi.net/rest-architectural-constraints/)
+15. Make a list of all relevant HTTP headers in REST?
+16. What is e-tag header used for?
+17. How can you control API caching using the http headers?
+18. What is internationalisation ? How to achieve internationalisation using Spring Boot? 
 
 Important links : 
 
