@@ -4,7 +4,7 @@
 
 2. [SAGA Pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-persistence/saga-pattern.html)
 
-3. [Circuit breaker design pattern](https://medium.com/@minadev/circuit-breaker-pattern-in-microservices-9568320f2059)
+3. [Circuit breaker design pattern](https://medium.com/@minadev/circuit-breaker-pattern-in-microservices-9568320f2059) Read [this](https://www.linkedin.com/advice/0/how-can-you-use-circuit-breakers-microservices) blog.
 
 * Behavioural Patterns
 
