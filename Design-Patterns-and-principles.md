@@ -11,13 +11,13 @@ Explain the difference between choreography and orchestration? When to use which
 
 
 
-* Structural Patterns
-
-1. Singleton pattern with lazy loading with clone safe -> Done
+* Structural Patterns - 1. Singleton pattern with lazy loading with clone safe -> Done
 2. Singleton pattern with eager loading with clone safe -> Done
 3. Singleton pattern with clone safety -> Done
 4. Singleton pattern with clone and Serialization safety -> Done
 5. Singleton implementation with Enum. -> Done
+
+
 
 
 * GoF Design Pattern Types
