@@ -63,3 +63,11 @@
     17. Collectors.toList()
 
 34. What are parallel streams? What is the default nature of streams? Parallel or Sequential?
+35. What is a blocking queue? What are various implementations of blocking queue? Explain working of LinkedBlockingQueue in detail?
+36. What is a thread local? when to use it?
+37. What is atomic int? When to use it?
+38. What is a deadlock? How to prevent it?
+39. What is the difference between a deadlock and a race condition?
+40. What is a critical section?
+41. What is a synchronised block?
+42. What is a semaphore?
