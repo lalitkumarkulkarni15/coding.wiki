@@ -71,3 +71,4 @@
 40. What is a critical section?
 41. What is a synchronised block?
 42. What is a semaphore?
+43. What is a navigable map?
