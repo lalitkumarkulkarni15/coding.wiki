@@ -7,3 +7,4 @@
 7. How to use xml for data transportation in Apache Kafka?
 8. Can we use Apache Kafka for synchronous communication? How?
 9. Explain the concept of Consumer Group?
+10. Can we run Apache Kafka without Zookeeper? If yes since which version? What has replaced Zookeeper? Why is zookeeper replaced?
