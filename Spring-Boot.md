@@ -1,0 +1,21 @@
+1. What are the child annotations of @SpringBootApplication?
+2. How is @Configuration behaviourally different than @Service and @Component?
+3. What happens if you replace @Configuration with @Component?
+4. What is meant by Auto Configuration?
+5. In how many ways can you load the application properties in the SpringBoot application?
+6. What to do if I want to create my own application properties file with name abc.properties? 
+7. Explain @PostConstruct? 
+8. Explain the concepts of AOP? What is an aspect, pointcut? Joinpoint?
+9. List down the actuators and its urls?
+10. How the micrometer is used with Spring Boot? How the data is passed to Prometheus?
+11. Explain what is isolation levels? What are the different isolation levels available in @Transactional annotation? When to use which one?
+12. What is transaction propagation levels? 
+13. How to only roll back the transaction for a specific exception?
+14. How to set up transaction timeout in @Transactional? What is the default transaction timeout if not set?
+15. Can you write @Transactional annotation to a private method?
+16. How to use a different web server other than tomcat? 
+17. Explain various bean scopes available? When to use which one? Which one is default?
+18. What happens if a prototype bean is injected in the singleton bean?
+19. What happens if a singleton bean is injected in the prototype bean?
+20. What is the use of @LookUp? When is it used?
+21. What is the use of @Qualifier? When is it used in which scenario? Explain an example?
