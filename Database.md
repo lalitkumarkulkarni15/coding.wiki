@@ -2,6 +2,7 @@
 2. Explain what are indexes? Advantages and disadvantages?
 3. Explain table partitioning? Advantages and disadvantages?
 4. Explain how a query works? Refer this [blog](https://www.linkedin.com/posts/raul-junco_one-of-the-favorite-topics-in-sql-interviews-activity-7228743389393924096-Henm?utm_source=share&utm_medium=member_desktop)
+5. What is eventual consistency?
 
 Important Links :- 
 
