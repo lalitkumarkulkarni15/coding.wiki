@@ -1,5 +1,9 @@
 [Design Pattern Blogs](https://www.linkedin.com/posts/ashishps1_10-blogs-to-learn-10-of-the-most-common-design-activity-7218832735182671872-7MXv?utm_source=share&utm_medium=member_desktop)
 
+1. [CQRS design pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-persistence/cqrs-pattern.html#:~:text=The%20command%20query%20responsibility%20segregation,throughput%2C%20latency%2C%20or%20consistency.)
+
+2. [SAGA Pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-persistence/saga-pattern.html)
+
 * Behavioural Patterns
 
 
