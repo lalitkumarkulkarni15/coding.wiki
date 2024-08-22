@@ -14,6 +14,8 @@
 14. How to deploy a spring boot microservices to Kubernetes.
 15. How to secure the microservices using OAuth 2.0 / JWT using Spring Security.
 16. How to design cloud architecture using Microsoft Azure to deploy spring boot microservice. ( Consume various relevant managed services ). 
+17. What is active - active configuration of deployment? How will you reduce the deployment down time of an application?
+18. What is blue green deployment?
 
 *  Important Links :   
 
