@@ -21,3 +21,4 @@
 21. What is the use of @Qualifier? When is it used in which scenario? Explain an example?
 22. Why Spring Boot 3 mandatorily requires Java 17? 
 23. What is cyclic dependency in Spring? How to avoid it?
+24. What is the role of @RefreshScope annotation? Which endpoint in Spring Boot is used to get fresh configuration from config server?
