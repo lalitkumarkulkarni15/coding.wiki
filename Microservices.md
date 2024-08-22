@@ -10,3 +10,4 @@
 10. Explain SAGA pattern in detail.
 11. What is rate limiting? How to implement rate limiting in Spring Boot?
 12. What is a blue green deployment technique?
+13. Explain 12 factor App in detail?
