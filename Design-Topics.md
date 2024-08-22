@@ -17,6 +17,7 @@
 17. What is active - active configuration of deployment? How will you reduce the deployment down time of an application?
 18. What is blue green deployment?
 19. What is canary testing and rolling deployments?
+20. Canary vs Blue Green deployments? 
 
 *  Important Links :   
 
