@@ -9,3 +9,4 @@
 9. Explain CQRS design pattern in detail.
 10. Explain SAGA pattern in detail.
 11. What is rate limiting? How to implement rate limiting in Spring Boot?
+12. What is a blue green deployment technique?
