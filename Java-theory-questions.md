@@ -75,3 +75,4 @@
 44. What is Immutable List? Difference between unmodifiable list and immutable list?
 45. What happen when we write String str = "abc"; internally ?
 46. What is Meta space?
+47. Explain various encryption algorithms / API available in Java to encrypt data at rest? And how about data in transit?
