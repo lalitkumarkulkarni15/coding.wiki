@@ -72,3 +72,6 @@
 41. What is a synchronised block?
 42. What is a semaphore?
 43. What is a navigable map?
+44. What is Immutable List? Difference between unmodifiable list and immutable list?
+45. What happen when we write String str = "abc"; internally ?
+46. What is Meta space?
