@@ -16,6 +16,7 @@
 16. How to design cloud architecture using Microsoft Azure to deploy spring boot microservice. ( Consume various relevant managed services ). 
 17. What is active - active configuration of deployment? How will you reduce the deployment down time of an application?
 18. What is blue green deployment?
+19. What is canary testing and rolling deployments?
 
 *  Important Links :   
 
