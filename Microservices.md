@@ -8,7 +8,7 @@
 8. How distributed transactions are handled in microservices?
 9. Explain CQRS design pattern in detail.
 10. Explain SAGA pattern in detail.
-11. What is rate limiting? How to implement rate limiting in Spring Boot?
+11. What is rate limiting? How to implement rate limiting in Spring Boot? Why is rate limiting important?
 12. What is a blue green deployment technique?
 13. Explain 12 factor App in detail?
 14. What are the different ways you can implement feature flags? Explain the pros and cons of it?
