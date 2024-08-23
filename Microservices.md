@@ -7,7 +7,7 @@
 7. What are 2 and 3 phase commits?
 8. How distributed transactions are handled in microservices?
 9. Explain CQRS design pattern in detail.
-10. Explain SAGA pattern in detail.
+10. Explain SAGA pattern in detail. What is difference between choreography and orchestration SAGA? 
 11. What is rate limiting? How to implement rate limiting in Spring Boot? Why is rate limiting important?
 12. What is a blue green deployment technique?
 13. Explain 12 factor App in detail?
