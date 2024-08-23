@@ -12,3 +12,4 @@
 12. What is a blue green deployment technique?
 13. Explain 12 factor App in detail?
 14. What are the different ways you can implement feature flags? Explain the pros and cons of it?
+15. What are the possible security attacks on a microservice? What are the ways to handle those?
