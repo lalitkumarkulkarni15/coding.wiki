@@ -22,7 +22,10 @@
 22. Why Spring Boot 3 mandatorily requires Java 17? 
 23. What is cyclic dependency in Spring? How to avoid it?
 24. What is the role of @RefreshScope annotation? Which endpoint in Spring Boot is used to get fresh configuration from config server?
-25. What is the significance of annotation @ConditionalOnProperty? Explain with an example? How can we use this property for implementing 
-    feature flags?
+25. What is the significance of annotation @ConditionalOnProperty? Explain with an example? How can we use this property for implementing feature flags?
+
 26. What is the difference between @ControllerAdvice and @RestControllerAdvice?
+Ans : @RestControllerAdvice is a combination of @ControllerAdvice + @ResponseBody. @ControllerAdvice usually expects a view resolver if we do not add @ResponseBody. Thus, @RestControllerAdvice is used for REST API and @ControllerAdvice is used for web applications.
+
+
 27. What is the use of @PostConstruct and @PreDestroy?
