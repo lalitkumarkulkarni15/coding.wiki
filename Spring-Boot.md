@@ -30,3 +30,5 @@ Ans 26 : @RestControllerAdvice is a combination of @ControllerAdvice + @Response
 
 
 27. What is the use of @PostConstruct and @PreDestroy?
+
+28. How to create your own property file and at a specific location in Spring Boot?
