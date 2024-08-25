@@ -26,7 +26,7 @@
 
 26. What is the difference between @ControllerAdvice and @RestControllerAdvice?
 
-Ans : @RestControllerAdvice is a combination of @ControllerAdvice + @ResponseBody. @ControllerAdvice usually expects a view resolver if we do not add @ResponseBody. Thus, @RestControllerAdvice is used for REST API and @ControllerAdvice is used for web applications.
+Ans 26 : @RestControllerAdvice is a combination of @ControllerAdvice + @ResponseBody. @ControllerAdvice usually expects a view resolver if we do not add @ResponseBody. Thus, @RestControllerAdvice is used for REST API and @ControllerAdvice is used for web applications.
 
 
 27. What is the use of @PostConstruct and @PreDestroy?
