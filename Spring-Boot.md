@@ -34,3 +34,5 @@ Ans 26 : @RestControllerAdvice is a combination of @ControllerAdvice + @Response
 28. How to create your own property file and at a specific location in Spring Boot?
 
 29. What are the different ways to inject properties in the Spring Boot application?
+
+30.What is the use of @ConfigurationsPropertiesScan? What is the use of @EnableConfigurationProperties? What is the difference between @ConfigurationPropertiesScan and @EnableConfigurationProperties
