@@ -24,3 +24,4 @@
 24. What is the role of @RefreshScope annotation? Which endpoint in Spring Boot is used to get fresh configuration from config server?
 25. What is the significance of annotation @ConditionalOnProperty? Explain with an example? How can we use this property for implementing 
     feature flags?
+26. What is the difference between @ControllerAdvice and @RestControllerAdvice?
