@@ -25,3 +25,4 @@
 25. What is the significance of annotation @ConditionalOnProperty? Explain with an example? How can we use this property for implementing 
     feature flags?
 26. What is the difference between @ControllerAdvice and @RestControllerAdvice?
+27. What is the use of @PostConstruct and @PreDestroy?
