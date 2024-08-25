@@ -21,4 +21,5 @@
 21. How to execute a stored procedure in JPA?
 22. When will you prefer JPA and when will you prefer JDBC Template?
 23. Which is more performant? JPA or Spring JDBC Template?
+24. When do we get cyclic and recursive data when we have entity relationships? How to avoid it?
  
