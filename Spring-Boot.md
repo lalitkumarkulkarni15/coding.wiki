@@ -25,6 +25,7 @@
 25. What is the significance of annotation @ConditionalOnProperty? Explain with an example? How can we use this property for implementing feature flags?
 
 26. What is the difference between @ControllerAdvice and @RestControllerAdvice?
+
 Ans : @RestControllerAdvice is a combination of @ControllerAdvice + @ResponseBody. @ControllerAdvice usually expects a view resolver if we do not add @ResponseBody. Thus, @RestControllerAdvice is used for REST API and @ControllerAdvice is used for web applications.
 
 
