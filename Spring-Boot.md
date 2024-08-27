@@ -38,3 +38,5 @@ Ans 26 : @RestControllerAdvice is a combination of @ControllerAdvice + @Response
 30. What is the use of @ConfigurationsPropertiesScan? What is the use of @EnableConfigurationProperties? What is the difference between @ConfigurationPropertiesScan and @EnableConfigurationProperties
 
 31. What happens if a write operation is performed when the @Transactional(readOnly=true)
+
+32. How many beans would be created of a class A if this class is annotated by @RestController? If it is a singleton bean then how concurrent requests to the RestController would be handled by the singleton bean?
