@@ -123,3 +123,8 @@
 6. Write code to generate ConcurrentModificationError.
 
 [Leetcode coding topics and resources](https://github.com/ashishps1/awesome-leetcode-resources)
+
+# LinkedList
+
+1. Check if there is a cycle in the linked list? Or check if the given linked list is circular?
+2. Write code to reverse a linked list?
