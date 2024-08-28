@@ -77,4 +77,5 @@
 46. What is Meta space?
 47. Explain various encryption algorithms / API available in Java to encrypt data at rest? And how about data in transit?
 48. What is the difference between Serialisable and Externalizable interface? When to use which interface?
+49. What if we want to serialise transient and static variables in java?
 
