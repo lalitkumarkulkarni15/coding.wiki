@@ -14,7 +14,7 @@
 14. Explain the class loader hierarchy Bootstrap, extension and system / application class loader and its responsibilities?
 15. Explain the garbage collection cycles and functioning? Refer this [blog](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7228789241680404483-jFJh?utm_source=share&utm_medium=member_desktop)
 16. Explain how the diamond problem arises in Java? How to resolve it?
-17. Explain the significance of serial version uuid during Serialization?
+17. Explain the significance of serial version uuid during Serialization? What happens if the serial version uuid of the serialised object is different than the deserialised object?
 18. Explain wild card mapping in Java Generics?
 19. What do you mean by Encapsulation, Abstraction, Polymorphism and Inheritance? With Examples?
 20. Difference between Spliterator and iterator and list iterator?
