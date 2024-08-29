@@ -19,4 +19,5 @@ Frequently asked in the interviews :-
 1. Lets say we have a microservice with 2 instance. How will you ensure fault tolerance in such scenarios?
 2. Lets say we have a microservice and we have a weekend sale, how will you ensure that the microservice takes care of the increased load and traffic on the weekends without vertically scaling or resource wastage?
 3. Lets say we have a microservice which has a scheduler with multiple instances. How will you ensure that it will not be picked up by more than one instances? How will you ensure that only one instance of microservice executes the service?
-4. Lets say we have microservice which is deployed at multiple geographies. Should it have multiple databases at each location the microservice is deployed? If yes, how will you ensure that all the databases are consistent?
+4. Lets say we have microservice which is deployed at multiple geographies. Should it have multiple databases at each location the microservice is deployed? If yes, how will you ensure that all the databases are consistent? How will you have microservice to take care from different geographies? How to design the database in such scenarios?
+5. How to use DDD to breakdown a monolithic application to smaller microservices?
