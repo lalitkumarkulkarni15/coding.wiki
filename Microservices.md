@@ -13,3 +13,8 @@
 13. Explain 12 factor App in detail?
 14. What are the different ways you can implement feature flags? Explain the pros and cons of it?
 15. What are the possible security attacks on a microservice? What are the ways to handle those?
+
+Frequently asked in the interviews :- 
+
+1. Lets say we have a microservice with 2 instance. How will you ensure fault tolerance in such scenarios?
+2. Lets say we have a microservice and we have a weekend sale, how will you ensure that the microservice takes care of the increased load and traffic on the weekends without vertically scaling or resource wastage?
