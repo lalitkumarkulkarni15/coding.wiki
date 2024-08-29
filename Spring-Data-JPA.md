@@ -24,4 +24,5 @@
 24. When do we get cyclic and recursive data when we have entity relationships? How to avoid it?
 25. What is the default mode for @OneToMany, @ManyToOne, @OneToOne and @ManyToMany ? Lazy loading or eager fetch?
 26. Explain the life cycle of an entity? What are various states?
+27. When do we get DetachedEntityException when using Spring Data JPA? How to fix this issue?
  
