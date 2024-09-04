@@ -20,6 +20,8 @@
 20. Canary vs Blue Green deployments? 
 21. What are the ways to switch on and switch off features in Microservice? What are various ways to implement feature flags in a 
     microservice?
+22. What is PCI-DSS, GDPR compliance guidelines?
+23. What is OWASP? 
 
 *  Important Links :   
 
