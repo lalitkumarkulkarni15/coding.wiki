@@ -7,6 +7,14 @@ Explain the difference between choreography and orchestration? When to use which
 
 3. [Circuit breaker design pattern](https://medium.com/@minadev/circuit-breaker-pattern-in-microservices-9568320f2059) Read [this](https://www.linkedin.com/advice/0/how-can-you-use-circuit-breakers-microservices) blog. -> Done
 
+4. Competing Consumer pattern - https://newsletter.systemdesigncodex.com/p/3-interview-questions-on-event-driven
+
+5. Retry messages pattern - https://newsletter.systemdesigncodex.com/p/3-interview-questions-on-event-driven
+
+6. Async request response pattern - https://newsletter.systemdesigncodex.com/p/3-interview-questions-on-event-driven
+
+
+
 * Behavioural Patterns
 
 
