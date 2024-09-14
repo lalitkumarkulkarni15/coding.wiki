@@ -14,6 +14,7 @@
 14. What are the different ways you can implement feature flags? Explain the pros and cons of it?
 15. What are the possible security attacks on a microservice? What are the ways to handle those?
 16. What is a transactional outbox design pattern in microservices? Which problem does it resolve? Link to the article : https://www.linkedin.com/posts/saurabh-dashora_i-asked-11-developers-and-found-that-8-were-activity-7239520572404027392-0dS3?utm_source=share&utm_medium=member_desktop
+17. Nice article on microservices design patterns. https://www.linkedin.com/posts/arslanahmad_microservices-systemdesign-activity-7239925787624148995-L4ka?utm_source=share&utm_medium=member_desktop
 
 Frequently asked in the interviews :- 
 
